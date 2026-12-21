@@ -13,7 +13,7 @@
 # ============================================================================
 
 # ---- uv: pinned by digest; the builder copies the binary out of it ----
-FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb225fd82d8ce6d66a81254bac85 AS uv
+FROM ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f AS uv
 
 # ---- builder: install the locked dependencies into an isolated virtualenv ----
 FROM python:3.11-slim AS builder
